@@ -10,6 +10,7 @@ RUN pip3 install fastapi uvicorn requests
 
 COPY app/main.py /app/main.py
 COPY docker/Modelfile /app/Modelfile
+COPY exaone-depression-q4.gguf /app/exaone-depression-q4.gguf
 
 WORKDIR /app
 
