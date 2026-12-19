@@ -1,0 +1,9 @@
+*.gguf
+*.safetensors
+*.bin
+merged_model/
+exaone-depression-ft/
+__pycache__/
+*.pyc
+.env
+*.log
